@@ -155,6 +155,22 @@ We work on resolving the tasks for two weeks and, during the sprint review,
 we demo the work we've been doing. We use retrospective to improve our procedures
 and start over.
 
+### Sprint backlog management
+
+The sprint backlog is the tool the team uses for coordinating and inspecting the
+progress of the project.
+
+Core-contributors own the sprint backlog which means they are free to manage
+the tasks on it the way they consider best. It also means they are responsible
+for keeping it in good shape. That means, among others:
+
+- Assigning to themselves when starting to work on an issue.
+- Moving the tasks between columns to reflect their actual status.
+- Removing themselves from the list of assignees if they decide to stop working on an issue.
+- [Sizing](#estimate-issues).
+- [Splitting](#split-the-tasks).
+
+
 ### Team best practices
 
 We are a global team! Our team is spread through Europe and the US. Remote-working implies
