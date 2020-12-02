@@ -225,4 +225,6 @@ of the task, need to make implementation and review fit in the effort agreed.
 Splitting tasks helps in keeping issues small, focused and independent so
 **more people can work in parallel without waiting times**.
 
-Splitting has also the advantage of **enabling faster value delivering**. There are tasks that do not require to be finished exhaustively before merging. Consider splitting them into actual work and a follow-up.
+Splitting also has the advantage of enabling faster value delivering. There are tasks that do not require to be finished exhaustively before being ready for merging. Consider splitting them into a smaller task with the big part of the changes and a follow-up for polishing.
+
+Be responsible when splitting tasks. Splitting is not for getting rid of work needed to be done but for merging. If you plan for a big task to be  done in a sprint, split and leave both in the sprint. There will be someone else that can take one leveraging parallel work or it will give you the opportunity of switching to a more important task before coming back to the follow-up.
