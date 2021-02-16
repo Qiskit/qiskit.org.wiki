@@ -2,7 +2,7 @@
 
 Welcome to the qiskit.org wiki! Most of the content here is for core
 contributors. However, be you an internal or external contributor, make
-sure you read the [contribution guidelines](https://github.com/Qiskit/qiskit.org/blob/master/CONTRIBUTING.md).
+sure you read the [contribution guidelines](https://github.com/Qiskit/qiskit.org/blob/main/CONTRIBUTING.md).
 There you will find general information about contributing to qiskit.org
 and other IBM Community Digital efforts.
 
@@ -19,10 +19,10 @@ specifics of the collaboration procedures we follow.
 
 Very often, implementing a user story implies publishing several features in an atomic
 batch. When it happens, we use a feature branch in the main repository for integrating
-all the needed changes before merging to `master`.
+all the needed changes before merging to `main`.
 
 When working against a feature branch, you consider the feature branch to be the
-`master` branch and so, when about to start a new task, you do:
+`main` branch and so, when about to start a new task, you do:
 
 ```sh
 git checkout feature-branch
@@ -54,12 +54,12 @@ Once all automated checks are passing and there is a positive review, the pull r
 can be merged. It does not matter if it is the author or the reviewer who merges the
 PR.
 
-When merging a regular pull request against `master` or a feature branch, the PR should
+When merging a regular pull request against `main` or a feature branch, the PR should
 be merged with the
 [Squash and Merge](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-pull-request-merges#squash-and-merge-your-pull-request-commits)
 option.
 
-When merging a feature branch against `master`, its history should be sanitized and
+When merging a feature branch against `main`, its history should be sanitized and
 merge with [Rebase and Merge](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-pull-request-merges#rebase-and-merge-your-pull-request-commits) to preserve all the intermediate commits.
 
 ### Delayed reviews
@@ -70,7 +70,7 @@ of fixing technical debt by the end of the sprint.
 
 They can only happen when the pull request is created against a feature branch. The delayed code
 review is required to be addressed in the same sprint, and a final review of the feature branch is
-required before merging. **No code can be merged into `master` without revision**.
+required before merging. **No code can be merged into `main` without revision**.
 
 Delayed reviews can only happen for pull requests authored by core members of the team and the
 strategy needs to be agreed in advance.
