@@ -21,8 +21,8 @@ Very often, implementing a user story implies publishing several features in an 
 batch. When it happens, we use a feature branch in the main repository for integrating
 all the needed changes before merging to `main`.
 
-When working against a feature branch, you should consider the feature branch branch
-from `main` and so, when about to start a new task, you do:
+When working against a feature branch, you should consider the feature branch behaves
+as `main` and so, when about to start a new task, you do:
 
 ```sh
 git checkout feature-branch
@@ -30,7 +30,7 @@ git pull upstream feature-branch
 git checkout -b issue-1234-new-header
 ```
 
-And keep an eye on `feature-branch` to always rebase your code on top of the most updated version of the `feature-branch`:
+And keep an eye on `feature-branch` to always rebase your code on top of the most updated version of it:
 
 ```sh
 git checkout feature-branch
