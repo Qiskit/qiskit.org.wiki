@@ -30,7 +30,7 @@ git pull upstream feature-branch
 git checkout -b issue-1234-new-header
 ```
 
-And keep an eye on `feature branch to always rebase your code on top of the most updated version of the `feature branch:
+And keep an eye on the `main` branch to always rebase your code on top of the most updated version of the `main`:
 
 ```sh
 git checkout feature-branch
