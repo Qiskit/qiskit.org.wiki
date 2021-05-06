@@ -70,8 +70,7 @@ They can only happen when the pull request is created against a feature branch. 
 review is required to be addressed in the same sprint, and a final review of the feature branch is
 required before merging. ** No developer can merge no code into `main` without revision**.
 
-Delayed reviews can only happen for pull requests authored by core members of the team and the
-strategy needs to be agreed in advance.
+Delayed reviews can only happen for pull requests authored by core members of the team and the strategy needs to be agreed upon in advance.
 
 ### Team best practices
 
@@ -153,6 +152,10 @@ We work on resolving the tasks for two weeks and, during the sprint review,
 we demo the work we've been doing. We use retrospectives to improve our procedures
 and start over.
 
+### Priorities
+
+The product owner is responsible for reviewing and setting new priorities at the beginning of the sprint planning. The development team is then responsible for advancing those during the sprint. `code-quality`-labeled issues are usually a second priority although we have mechanisms for improving code quality [from sprint to sprint](#always-increase-dev-quality) and special "refactor sprints" to focus on quality only. [During refactor sprints](#the-dev-quality-sprint), `code-quality` issues are the main priority.
+
 ### Sprint backlog management
 
 The sprint backlog is the tool the team uses for coordinating and inspecting the
@@ -168,6 +171,18 @@ for keeping it in good shape. That means, among others:
 - [Sizing](#estimate-issues).
 - [Splitting](#split-the-tasks).
 
+
+### The dev-quality sprint
+
+A.k.a "the refactor sprint".
+
+Development experience has an impact on user satisfaction and product life-cycle. A suboptimal development experience means less maintainable code which increases the difficulty of developing new features, or improving and fixing current ones. The team always produces production-ready code. However, we are conscious that the sprint dynamics such as deadlines, re-prioritization, sudden course changes can have an impact on code quality.
+
+It is the responsibility of the dev team to stop working on user stories and ask (and plan) a "dev-quality" sprint. During this sprint, the product owner is no longer responsible for setting the priorities. **The dev team is now the one responsible for prioritizing** and working on [those things](https://github.com/Qiskit/qiskit.org/issues?q=is%3Aopen+is%3Aissue+label%3Acode-quality) that would enable them to work comfortably again.
+
+It is the perfect time for some code refactors, increasing test coverage, fixing delayed bugs, correcting typos, improving documentation, updating the architecture diagrams, polishing designs, updating the brand book, or switching to a new framework...
+
+Dev-quality sprints are sprints with the goal of **reducing technical debt**.
 
 ### Team best practices
 
@@ -185,6 +200,10 @@ development of the sprint.
 Working in a global team imposes new communication challenges. If the information
 is not shared, part of the team can (in words of @techtolentino) go to sleep fully
 aligned and awake completely misaligned!
+
+It also requires fluid and trusted conversations so get to know your teammates, build a
+professional rapport based on mutual confidence, respect, and appreciation. Provide both
+encouraging and corrective feedback, be relevant and timely.
 
 #### Keep track of compromises
 
@@ -226,3 +245,7 @@ Splitting tasks helps in keeping issues small, focused, and independent so
 Splitting also has the advantage of **enabling faster value delivering**. Some tasks do not require to be finished exhaustively before being ready for merging. Consider splitting them into a smaller task with the big part of the changes and a polishing follow-up.
 
 Be responsible when splitting tasks. **Splitting is not for getting rid of work that needed to be done** but for merging. If you plan for a big task to be done in a sprint, split and leave both in the sprint. There will be someone else that can take one leveraging parallel work, or it will give you the opportunity of switching to a more important task before coming back to the follow-up.
+
+#### Always increase dev-quality
+
+The team always produces production-ready code. That's the regular thing. However, the process of producing new code is not a perfect one and technical debt generated and accumulates through the process. In every sprint, try to always solve a [code-quality](https://github.com/Qiskit/qiskit.org/issues?q=is%3Aopen+is%3Aissue+label%3Acode-quality) issue. Choose the easiest ones with the biggest impact and use "refactor sprints" to get rid of big chunks of technical debt.
