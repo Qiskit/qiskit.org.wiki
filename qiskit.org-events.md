@@ -14,7 +14,7 @@ The following table summarizes the Airtable columns involved in the generation o
 | Type of Event | Type of Event | For the tags in the event card labelled **Event type** and also used for filtering according to the types checked in the **Filter region**. If the user selects no type, the UI shows all the events, without filtering by type. | Multiple texts from a list
 | Event Website | Website | Used for the field **Event link** | Single text
 | Event Location | Event Location | Used for the field **Event location** | Single text
-| Region | Region | Used for filtering the events according to the regions checked in the **Filter region**. If the user selects no region, the UI shows all the events, without filtering by region. | Single text from a list
+| Region | Region | Used for filtering the events according to the regions checked in the **Filter region**. If the user selects no region, the UI shows all the events, without filtering by region. | ~~Single~~ Multiple texts from a list
 | Picture? | Image / Icon | Used as the **Event picture** | An image URL<sup>*</sup>
 | SUZIE - for website? | Add to Event Site | Indicates if it should appear in the event's page | Yes/no
 
