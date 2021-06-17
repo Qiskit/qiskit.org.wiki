@@ -138,8 +138,10 @@ be done.
 We use a customized version of [scrum](https://www.atlassian.com/agile/scrum) with
 2-week sprints and online dailies:
 
+
 | What?                | Why?                                                           | When?                                            | Where?                    |
 |----------------------|----------------------------------------------------------------|--------------------------------------------------|---------------------------|
+| Dev Backlog Discussion      | To review backlog, prior to Sprint planning                                   | Every other Tuesday from 9.30 am to 10.30 am EST | Randy's WebEx room        |
 | Sprint planning      | To plan for the next 2 weeks                                   | Every other Tuesday from 10.30 am to 11.30 am EST | Leron's WebEx room        |
 | Sprint review        | To present the work of the sprint in front of the stakeholders | Every other Monday from 10.30 am to 11.30 am EST | Leron's WebEx room        |
 | Sprint retrospective | To review and improve our processes                            | Every other Friday from 10.00 am to 10.45 am EST | Salva's WebEx room        |
@@ -249,3 +251,8 @@ Be responsible when splitting tasks. **Splitting is not for getting rid of work 
 #### Always increase dev-quality
 
 The team always produces production-ready code. That's the regular thing. However, the process of producing new code is not a perfect one and technical debt generated and accumulates through the process. In every sprint, try to always solve a [code-quality](https://github.com/Qiskit/qiskit.org/issues?q=is%3Aopen+is%3Aissue+label%3Acode-quality) issue. Choose the easiest ones with the biggest impact and use "refactor sprints" to get rid of big chunks of technical debt.
+
+
+#### Dev Backlog Discussion
+
+As part of the the development team's best practices, we meet at the start of each sprint, prior to our team planning session. This allows the developers to review the backlog, discuss task splitting, size stories, and identify opportunities for clarification.
