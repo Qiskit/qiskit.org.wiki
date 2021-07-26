@@ -127,6 +127,28 @@ should represent a meaningful atomic change. For instance, if you commit a new f
 to realize it is broken because you misspelled a variable, add another commit for fixing it,
 then rebase and combine both commits.
 
+### Deployment
+
+The qiskit.org application uses [GitHub Actions](https://docs.github.com/en/actions) to automate releases. This enables us to establish a Workflow and specify various steps that we need to include in our build process.
+
+In the current configuration, the `build and deploy` Workflow is initiated by the following events:
+
+- a manual trigger of the build
+- a push to the `main` branch (merge)
+- triggered automatically, as a part of a scheduled cron job (runs daily at 08:00am UTC)
+
+
+
+This `build and deploy` process includes the following steps:
+
+- checks out project repo
+- installs dependencies
+- generates assets
+- deploys to IBM Cloud Object Storage
+
+It's important to note that the [`Deploy`](https://github.com/Qiskit/qiskit.org/blob/main/.github/workflows/deploy.workflow.yml#L41) step, which deploys the generated project assets to IBM Cloud Storage, is part of a larger process that involves other repositories as well. For security/privacy purposes, that _larger_ process is available in an internal, private repository [here](https://github.ibm.com/IBM-Q-Software/qiskit-community-mgt/tree/master/docs_deploy). Lastly, the `secrets` used for deploying are maintained by a joint effort between infrastructure team (for qiskit.org).
+
+
 ## Project management
 
 In Qiskit, we take open-source seriously and want to be open and transparent to
