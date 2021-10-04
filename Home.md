@@ -68,7 +68,7 @@ of fixing technical debt by the end of the sprint.
 
 They can only happen when the pull request is created against a feature branch. The delayed code
 review is required to be addressed in the same sprint, and a final review of the feature branch is
-required before merging. ** No developer can merge no code into `main` without revision**.
+required before merging. **No developer can merge no code into `main` without revision**.
 
 Delayed reviews can only happen for pull requests authored by core members of the team and the strategy needs to be agreed upon in advance.
 
