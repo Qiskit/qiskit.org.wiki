@@ -1,13 +1,12 @@
+
 # The qiskit.org wiki
 
 Welcome to the qiskit.org wiki! Most of the content here is for core
-contributors. However, be you an internal or external contributor, make
-sure you read the [contribution guidelines](https://github.com/Qiskit/qiskit.org/blob/main/CONTRIBUTING.md).
-There you will find general information about contributing to qiskit.org
+contributors. However, whether you're an internal or external contributor, make
+sure you read the [contribution guidelines](https://github.com/Qiskit/qiskit.org/blob/main/CONTRIBUTING.md). There you will find general information about contributing to qiskit.org
 and other IBM Community Digital efforts.
 
-When you finish reading the contribution guidelines, you can return here to
-learn more about core contributor procedures.
+When you finish reading the contribution guidelines, return here to learn more about core contributor procedures.
 
 ## Dealing with code
 
@@ -42,7 +41,7 @@ git rebase -i feature-branch
 ### Live previews
 
 As part of our continuous integration infrastructure, every pull request receives a
-dedicated URL by [Vercel](https://vercel.com/) to preview the changes in it.
+dedicated URL to preview the changes in it.
 
 When the contribution comes from an external contributor, previews require authorization
 from one of the core members of the team.
@@ -163,11 +162,12 @@ We use a customized version of [scrum](https://www.atlassian.com/agile/scrum) wi
 
 | What?                | Why?                                                           | When?                                            | Where?                    |
 |----------------------|----------------------------------------------------------------|--------------------------------------------------|---------------------------|
-| Dev Backlog Discussion      | To review backlog, prior to Sprint planning                                   | Every other Tuesday from 9.30 am to 10.30 am EST | Randy's WebEx room        |
-| Sprint planning      | To plan for the next 2 weeks                                   | Every other Tuesday from 10.30 am to 11.30 am EST | Leron's WebEx room        |
-| Sprint review        | To present the work of the sprint in front of the stakeholders | Every other Monday from 10.30 am to 11.30 am EST | Leron's WebEx room        |
-| Sprint retrospective | To review and improve our processes                            | Every other Friday from 10.00 am to 10.45 am EST | Salva's WebEx room        |
-| Dailies              | To plan for the day and keep the team aware of our work     | All days around 10.00 am (your timezone)                         | In `qiskit-digital` Slack |
+| Backlog grooming sync      | Review backlog and establish sprint priorities                                   | Every other Monday from 10:00 am to 10:30 am EST | Russell's WebEx        |
+| Dev backlog sync      | Discuss and assign prioritized tasks for the sprint                                   | Every other Tuesday from 11:00 am to 11:45 am EST | Yaiza's WebEx        |
+| Sprint planning        | Present agreed upon sprint tasks in front of stakeholders | Every other Tuesday from 11:30 am to 12:00 am EST | Russell's WebEx        |
+| Working sessions       | Working session with Qiskit org stakeholders     | Every other Wednesday from 10:00 am to 10:45 am EST     | Yaiza's WebEx |
+| Sprint retrospective | To review and improve our processes as a team                            | Every other Friday from 10:00 am to 10:45 am EST | Randy's WebEx        |
+
 
 A regular sprint looks like follows: the backlog gets populated and prioritized
 with [user stories](https://github.com/Qiskit/qiskit.org/issues?q=is%3Aopen+is%3Aissue+label%3A%22type%3A+user+story%22) before the sprint planning.
@@ -268,7 +268,7 @@ Splitting tasks helps in keeping issues small, focused, and independent so
 
 Splitting also has the advantage of **enabling faster value delivering**. Some tasks do not require to be finished exhaustively before being ready for merging. Consider splitting them into a smaller task with the big part of the changes and a polishing follow-up.
 
-Be responsible when splitting tasks. **Splitting is not for getting rid of work that needed to be done** but for merging. If you plan for a big task to be done in a sprint, split and leave both in the sprint. There will be someone else that can take one leveraging parallel work, or it will give you the opportunity of switching to a more important task before coming back to the follow-up.
+Be responsible when splitting tasks. **Splitting is not for getting rid of work that needs to be done** but for merging. If you plan for a big task to be done in a sprint, split and leave both in the sprint. There will be someone else that can take one leveraging parallel work, or it will give you the opportunity of switching to a more important task before coming back to the follow-up.
 
 #### Always increase dev-quality
 
